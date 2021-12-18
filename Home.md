@@ -1,5 +1,5 @@
 Welcome to the Pixel wiki!
 
-These pages contain practical development information on how to use the Pixel Game Framework. If you are looking for code documentation, please check the "docs" folder in each associated sub-module of the Java project.
+These pages contain practical development information on how to use the Pixel Game Framework. If you are looking for code (api) documentation, please check the javadoc available on each module.
 
-Check the getting started page to begin your awesome journey with Pixel 🥇
+Continue to the [getting started](https://github.com/joafalves/pixel-community/wiki/1.-Getting-Started) section to begin your awesome journey with Pixel 🥇
