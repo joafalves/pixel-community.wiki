@@ -16,10 +16,10 @@ Bellow is a list of the currently supported features, check the learning section
   * Native window creation (OpenGL).
   * Audio is provided by OpenAL.
 * Sprite rendering (via `SpriteBatch`).
-  * Single texture rendering.
+  * Texture rendering (with support for manual depth sorting).
   * TexturePack support (includes texture pack JSON importers).
   * Custom GLSL shader support.
-  * Post-processing effects (you can easily add custom shaders).
+  * Post-processing effects (allows custom shaders).
 * Text rendering
   * Compatible with `FreeType` supported fonts.
   * Automatic creation of font textures based on source fonts.
