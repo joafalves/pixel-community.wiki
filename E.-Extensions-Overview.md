@@ -1,6 +1,6 @@
 ### What are extensions?
 
-Extensions serve to expand the Pixel array of capabilities by providing additional features. They are typically more specific than the core modules (aren't generic enough to be included in all projects) and so they are separated into different dependencies.
+Extensions serve to expand the Pixel array of capabilities by providing additional features. They are typically more specific than the core modules (aren't generic enough to be included in all projects) and so they are separated into standalone dependencies.
 
 ### How to import extensions?
 
