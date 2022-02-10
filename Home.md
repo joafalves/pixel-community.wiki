@@ -53,7 +53,7 @@ Bellow is a list of the currently supported features, check the learning section
   * Full GUI solution with CSS support.
 * Physics - (module: pixel-ext-physics) - WORK IN PROGRESS
 
-In addition, this framework is built on top of LWJGL and it supports out-of-the-box their extensions (for example: [ImGui](https://github.com/joafalves/pixel-community/tree/devel/demos/imgui)).
+In addition, since this framework is built on top of LWJGL, it easily supports their extensions (for example: [ImGui](https://github.com/joafalves/pixel-community/tree/devel/demos/imgui)).
 
 If you want to use the Pixel framwork with Kotlin, please refer to [this demo](https://github.com/joafalves/pixel-community/tree/devel/demos/kotlin).
 
